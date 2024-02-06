@@ -10,6 +10,8 @@
 
 ![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/2cb6db07-6f6d-4c0c-9fad-3ebe4c32280e)
 
-# Object digram
+# Class diagram & components
+
+![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/b88b17e5-412e-4982-9960-06beab9a8897)
 
 
