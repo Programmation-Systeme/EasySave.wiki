@@ -1,4 +1,5 @@
 # Use Case Diagram
+This file contains UML diagrams illustrating various aspects of the EasySave system. It includes a Use Case Diagram, a State Diagram, a Sequence Diagram, and a Class Diagram with its components.
 
 ![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/a0a5ae8d-a08c-41f6-b64e-660985fdc51f)
 
