@@ -8,7 +8,7 @@
 
 # Sequence diagram
 
-![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/2cb6db07-6f6d-4c0c-9fad-3ebe4c32280e)
+![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/88c53306-3dcc-4786-b90d-f3a457682b79)
 
 # Class diagram & components
 
