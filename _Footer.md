@@ -1,6 +1,6 @@
 ## Contributor 
 
-Individuals who have contributed to EasySave, made with ❤️
+Individuals who have contributed to EasySave, made with ❤️ by
 
 <table >
   <td align="center">
