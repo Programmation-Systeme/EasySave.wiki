@@ -9,7 +9,7 @@ This file contains UML diagrams illustrating various aspects of the EasySave sys
 
 # Sequence diagram
 
-![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/88c53306-3dcc-4786-b90d-f3a457682b79)
+![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/2741e20c-13ec-4e31-9b07-9f4a054d09c9)
 
 # Class diagram & components
 
