@@ -5,7 +5,7 @@ This file contains UML diagrams illustrating various aspects of the EasySave sys
 
 # State Diagram
 
-![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/a2ea6058-1bf1-4b07-b25c-d745915c8a68)
+![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/7d242538-c82d-44ee-b99f-39b4be72de43)
 
 # Sequence diagram
 
