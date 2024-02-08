@@ -13,6 +13,7 @@ This file contains UML diagrams illustrating various aspects of the EasySave sys
 
 # Class diagram & components
 
-![image](https://github.com/Programmation-Systeme/EasySave/assets/96482486/b88b17e5-412e-4982-9960-06beab9a8897)
+![azfa](https://github.com/Programmation-Systeme/EasySave/assets/96482486/a6eec445-8c67-47f0-9885-3453185f689e)
+
 
 
