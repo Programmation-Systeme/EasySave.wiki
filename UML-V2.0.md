@@ -2,6 +2,7 @@ This file contains UML diagrams illustrating various aspects of the EasySave V2.
 
 # Use Case Diagram
 
+![Diagramme de cas d'utilisation(1)](https://github.com/Programmation-Systeme/EasySave/assets/96482486/32c74387-e597-44a4-94c7-fbc1d219e841)
 
 # State Diagram
 
