@@ -18,3 +18,5 @@ This file contains UML diagrams illustrating various aspects of the EasySave V2.
 ![Diagramme de séquences V2 (1)](https://github.com/Programmation-Systeme/EasySave/assets/118427837/a7d9b6c3-3cbd-4dbf-947e-ae61e9998132)
 
 # Class diagram & components
+
+![Diagramme de cas d'utilisation(2)](https://github.com/Programmation-Systeme/EasySave/assets/96482486/7eee33f3-d2cf-4fc6-975a-8d1be92ac505)
